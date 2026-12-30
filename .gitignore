@@ -1,0 +1,10 @@
+.subscriptions.json
+.subscriptions.json.tmp
+method-log.jsonl
+trigger-log.jsonl
+.trigger-last
+__pycache__/
+inbox/*
+outbox/*
+!inbox/.gitkeep
+!outbox/.gitkeep
